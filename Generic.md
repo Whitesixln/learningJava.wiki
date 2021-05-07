@@ -19,5 +19,5 @@ public class ListErr {
     }
 }
 ```
-![](https://dss1.bdstatic.com/70cFuXSh_Q1YnxGkpoWK1HF6hhy/it/u=2471826223,1654648024&fm=26&gp=0.jpg)
+![](blob:https://pic.gimhoy.com/c2f77306-76cd-448c-853b-665fb4c300ca)
 
