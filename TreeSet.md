@@ -2,7 +2,7 @@
 
 ### 练习：
 
-<img src="https://gitee.com/whitesixln/pic-go-picture/raw/master/img/image-20210507223059870.png" alt="1" style="zoom:50%;" />
+<img src="https://gitee.com/whitesixln/pic-go-picture/raw/master/img/image-20210507223059870.png" alt="1" style="zoom:60%;" />
 
 
 
